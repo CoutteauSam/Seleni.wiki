@@ -4,7 +4,7 @@ Seleni currently adds:
 
 Two [Entity Actions](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
 
-- [`seleni:creeper_boom`](/)
+- [`seleni:creeper_boom`](https://github.com/CoutteauSam/Seleni/wiki/(Entity-Action-Type)-Creeper-Boom)
 - [`seleni:area_effect_from_active_status_effects`](/)
 
 Seven [Power Types](https://origins.readthedocs.io/en/latest/types/power_types/)
