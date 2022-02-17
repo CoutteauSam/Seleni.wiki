@@ -1,0 +1,22 @@
+Welcome to the Seleni wiki!
+
+Seleni currently adds:
+
+Two [Entity Actions](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
+
+- [`seleni:creeper_boom`](/)
+- [`seleni:area_effect_from_active_status_effects`](/)
+
+Seven [Power Types](https://origins.readthedocs.io/en/latest/types/power_types/)
+
+- [`seleni:no_air`](/)
+- [`seleni:modify_size`](/)
+- [`seleni:charged`](/)
+- [`seleni:modify_behavior`](/)
+- [`seleni:skin_overlay`](/)
+- [`seleni:end_crystal`](/)
+- [`seleni:faster_potion`](/)
+
+One [Scale Type](https://github.com/Virtuoel/Pehkui/wiki/Scale-Types)
+
+- [`seleni:modify_size`](/)
