@@ -60,5 +60,5 @@ https://github.com/CoutteauSam/Seleni
 ```
 **CurseForge:**
 ```
-WIP
+https://www.curseforge.com/minecraft/mc-mods/seleni
 ```
