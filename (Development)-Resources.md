@@ -1,0 +1,1 @@
+https://fabricmc.net/wiki/tutorial:setup
