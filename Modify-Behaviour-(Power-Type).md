@@ -1,6 +1,6 @@
 ## Description
 
-Cause entities to lose interest in the power holder
+Causes entities to lose interest in the power holder.
 
 ## Fields
 
