@@ -14,4 +14,4 @@ _This power type has no fields._
     "type":"seleni:charged"
 }
 ```
-(This will create a charged effect similar to a charged creeper around the player).
+(This will create a charged effect similar to a charged creeper around the power holder).
