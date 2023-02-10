@@ -1,4 +1,4 @@
-[(Entity Action Type)](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
+## Description
 
 Summons an area effect cloud and copies the status effects from the source entity to it.
 
@@ -11,7 +11,7 @@ Summons an area effect cloud and copies the status effects from the source entit
 | `radius_on_use`      | [Float][1]           | `-0.5`           | Determines how much the radius changes after an entity uses it        |
 
 
-## Examples
+## Example
 
 ```json
 {
@@ -21,11 +21,7 @@ Summons an area effect cloud and copies the status effects from the source entit
 }
 ```
 
-This will spawn an area effect cloud with radius 10 which shrinks by 1 block every use.
-
-
-
+(This will spawn an area effect cloud with radius 10 which shrinks by 1 block every use).
 
 [1]: https://origins.readthedocs.io/en/latest/types/data_types/float/
 [2]: https://origins.readthedocs.io/en/latest/types/data_types/boolean/
-[3]: https://origins.readthedocs.io/en/latest/types/data_types/string/
