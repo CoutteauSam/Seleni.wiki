@@ -12,6 +12,6 @@ Gives the entity (only works on players) a skin overlay based on the texture pro
 ```json
 {
 	"type":"seleni:skin_overlay",
-	"texture":"namespace:textures/overlays/overlay.png,
+	"texture":"namespace:textures/overlays/overlay.png",
 }
 ```
