@@ -1,7 +1,7 @@
 ## Description
 
-Gives the entity (only works on players) a skin overlay based on the texture provided
-(This is a visual effect only)
+Gives the entity (only works on players) a skin overlay based on the texture provided.
+_(This is a visual effect only)_
 
 ## Fields
 
@@ -13,7 +13,7 @@ Gives the entity (only works on players) a skin overlay based on the texture pro
 
 ```json
 {
-  "type":"seleni:skin_overlay",
-  "texture":"namespace:textures/overlays/overlay.png",
+    "type":"seleni:skin_overlay",
+    "texture":"namespace:textures/overlays/overlay.png",
 }
 ```
