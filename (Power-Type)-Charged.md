@@ -9,7 +9,7 @@ Gives the entity (only works on players) a charged effect similar to charged cre
 
 _This power has no fields_
 
-## Examples
+## Example
 
 ```json
 {
