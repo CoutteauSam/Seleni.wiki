@@ -10,8 +10,8 @@ Two [Entity Actions Types](https://origins.readthedocs.io/en/latest/types/entity
 Seven [Power Types](https://origins.readthedocs.io/en/latest/types/power_types/)
 
 - [`seleni:no_air`](/)
-- [`seleni:modify_size`](/)
-- [`seleni:charged`](/)
+- [`seleni:modify_size`](https://github.com/CoutteauSam/Seleni/wiki/(Power-Type)-Modify-Size)
+- [`seleni:charged`](https://github.com/CoutteauSam/Seleni/wiki/(Power-Type)-Charged)
 - [`seleni:modify_behavior`](/)
 - [`seleni:skin_overlay`](/)
 - [`seleni:end_crystal`](/)
