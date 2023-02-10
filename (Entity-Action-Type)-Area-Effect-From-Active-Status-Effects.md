@@ -15,9 +15,9 @@ Summons an area effect cloud and copies the status effects from the source entit
 
 ```json
 {
-  "type": "seleni:area_effect_from_active_status_effects",
-  "radius": 10.0,
-  "radius_on_use": -1.0
+    "type":"seleni:area_effect_from_active_status_effects",
+    "radius":10.0,
+    "radius_on_use":-1.0
 }
 ```
 
