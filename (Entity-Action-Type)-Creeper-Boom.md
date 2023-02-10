@@ -15,9 +15,9 @@ Summons a creeper explosion at the position of the entity
 
 ```json
 {
-  "type": "seleni:creeper_boom",
-  "drop_skulls": true,
-  "radius": 6
+  "type":"seleni:creeper_boom",
+  "drop_skulls":true,
+  "radius":6
 }
 ```
 
@@ -29,3 +29,5 @@ If you simply want an explosion it's better to use [Explode (Entity Action Type)
 
 
 [1]: https://origins.readthedocs.io/en/latest/types/data_types/float/
+[2]: https://origins.readthedocs.io/en/latest/types/data_types/boolean/
+[3]: https://origins.readthedocs.io/en/latest/types/data_types/string/
