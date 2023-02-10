@@ -1,3 +1,5 @@
+## Description
+
 Gives the entity (only works on players) a skin overlay based on the texture provided
 (This is a visual effect only)
 
