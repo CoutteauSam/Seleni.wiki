@@ -5,7 +5,7 @@ Gives the entity (only works on players) a charged effect similar to charged cre
 
 ## Fields
 
-_This power type has no fields_
+_This power type has no fields._
 
 ## Example
 
