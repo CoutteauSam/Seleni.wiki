@@ -6,10 +6,7 @@ You might need to reimport/rebuild/reload your (gradle) project after these chan
 
 `repositories {`
 ```gradle
-	maven {
-		name "jitpack"
-		url "https://jitpack.io"
-	}
+	maven { url = "https://jitpack.io/" }
 ```
 `}`
 
@@ -17,24 +14,22 @@ You might need to reimport/rebuild/reload your (gradle) project after these chan
 
 `dependencies {`
 ```gradle
-	modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
-	modImplementation "com.github.apace100:origins-fabric:${origins_version}"
-	modImplementation("com.github.virtuoel:pehkui:${pehkui_version}") {
-		exclude(group: "net.fabricmc.fabric-api")
-	}
-	modImplementation "com.github.CoutteauSam:Seleni:${seleni_version}"
+	modImplementation("net.fabricmc.fabric-api:fabric-api:${fabric_version}")
+	modImplementation("com.github.apace100:origins-fabric:${origins_version}")
+	modImplementation("com.github.virtuoel:pehkui:${pehkui_version}")
+	modImplementation("com.github.CoutteauSam:Seleni:${seleni_version}")
 ```
 `}`
 
 ---
 **gradle.properties**
 ```gradle
-fabric_version=0.46.2+1.18
-origins_version=1.3.1
-pehkui_version=3.0.0
-seleni_version=0.1.0
+fabric_version=0.73.2+1.19.3
+origins_version=1.8.1
+pehkui_version=3.6.3
+seleni_version=0.2.1
 ```
-Change these versions to the ones relevant to your project.
+_(Change these versions to the ones relevant to your project)_
 
 ---
 
