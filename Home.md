@@ -1,4 +1,4 @@
-Welcome to the Seleni wiki!
+## Welcome to the Seleni wiki!
 
 Seleni currently adds:
 
