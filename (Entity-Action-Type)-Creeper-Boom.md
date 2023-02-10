@@ -15,9 +15,9 @@ Summons a creeper explosion at the position of the entity
 
 ```json
 {
-  "type":"seleni:creeper_boom",
-  "drop_skulls":true,
-  "radius":6
+    "type":"seleni:creeper_boom",
+    "drop_skulls":true,
+    "radius":6
 }
 ```
 
