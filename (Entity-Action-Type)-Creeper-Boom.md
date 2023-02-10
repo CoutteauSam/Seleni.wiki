@@ -1,4 +1,4 @@
-[(Entity Action Type)](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
+## Description
 
 Summons a creeper explosion at the position of the entity
 
@@ -11,7 +11,7 @@ Summons a creeper explosion at the position of the entity
 | `create_fire`        | [Boolean][2]         | `false`          | Determines whether the explosion should create fire                   |
 | `destruction_type`   | [String][3]          | `"none"`         | Determines if the explosion should destroy the terrain, destroy the terrain and drop the loot of the blocks, or none (`"destroy"`, `"break"` or `"none"` respectively).|
 
-## Examples
+## Example
 
 ```json
 {
@@ -21,16 +21,11 @@ Summons a creeper explosion at the position of the entity
 }
 ```
 
-This will create a charged creeper explosion which doesn't destroy blocks or create fire.
+(This will create a charged creeper explosion which doesn't destroy blocks or create fire).
 
 ## Notes
 
 If you simply want an explosion it's better to use [Explode (Entity Action Type)](https://origins.readthedocs.io/en/latest/types/entity_action_types/explode/)
 
 
-
-
-
 [1]: https://origins.readthedocs.io/en/latest/types/data_types/float/
-[2]: https://origins.readthedocs.io/en/latest/types/data_types/boolean/
-[3]: https://origins.readthedocs.io/en/latest/types/data_types/string/
