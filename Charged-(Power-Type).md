@@ -1,7 +1,7 @@
 ## Description
 
-Gives the entity (only works on players) a charged effect similar to charged creepers
-(This is a visual effect only)
+Gives the entity (only works on players) a charged effect similar to charged creepers.
+_(This is a visual effect only)_
 
 ## Fields
 
