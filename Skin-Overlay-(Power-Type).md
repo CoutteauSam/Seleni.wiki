@@ -17,3 +17,4 @@ _(This is a visual effect only)_
     "texture":"namespace:textures/overlays/overlay.png",
 }
 ```
+(This will overlay the file located at /textures/overlays/overlay.png on the power holder's skin).
