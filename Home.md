@@ -4,16 +4,16 @@ Seleni currently adds:
 
 Two [Entity Actions Types](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
 
-- [`seleni:creeper_boom`](https://github.com/CoutteauSam/Seleni/wiki/(Entity-Action-Type)-Creeper-Boom)
-- [`seleni:area_effect_from_active_status_effects`](https://github.com/CoutteauSam/Seleni/wiki/(Entity-Action-Type)-Area-Effect-From-Active-Status-Effects)
+- [`seleni:creeper_boom`](https://github.com/CoutteauSam/Seleni/wiki/Creeper-Boom-(Entity-Action-Type))
+- [`seleni:area_effect_from_active_status_effects`](https://github.com/CoutteauSam/Seleni/wiki/Area-Effect-From-Active-Status-Effects-(Entity-Action-Type))
 
 Seven [Power Types](https://origins.readthedocs.io/en/latest/types/power_types/)
 
 - [`seleni:no_air`](/)
-- [`seleni:modify_size`](https://github.com/CoutteauSam/Seleni/wiki/(Power-Type)-Modify-Size)
-- [`seleni:charged`](https://github.com/CoutteauSam/Seleni/wiki/(Power-Type)-Charged)
-- [`seleni:modify_behavior`](/)
-- [`seleni:skin_overlay`](/)
+- [`seleni:modify_size`](https://github.com/CoutteauSam/Seleni/wiki/Modify-Size-(Power-Type))
+- [`seleni:charged`](https://github.com/CoutteauSam/Seleni/wiki/Charged-(Power-Type))
+- [`seleni:modify_behavior`](https://github.com/CoutteauSam/Seleni/wiki/Modify-Behaviour-(Power-Type))
+- [`seleni:skin_overlay`](https://github.com/CoutteauSam/Seleni/wiki/Skin-Overlay-(Power-Type))
 - [`seleni:end_crystal`](/)
 - [`seleni:faster_potion`](/)
 
