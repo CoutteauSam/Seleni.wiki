@@ -1,6 +1,6 @@
 ## Description
 
-Summons an area effect cloud and copies the status effects from the source entity to it.
+Spawns an area effect based on the effects an entity currently has.
 
 ## Fields
 
