@@ -1,6 +1,6 @@
 ## Description
 
-Increases the rate at which a potion effect runs out
+Causes potion effects to run out quicker
 
 ## Fields
 
