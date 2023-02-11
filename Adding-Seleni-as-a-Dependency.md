@@ -3,22 +3,22 @@ In order to add Seleni as a dependency for your modding project, you will need t
 ---
 **build.gradle**
 
-`repositories {`
 ```gradle
+    repositories {
 	maven { url = "https://jitpack.io/" }
+    }
 ```
-`}`
 
 ...
 
-`dependencies {`
 ```gradle
+    dependencies {
 	modImplementation("net.fabricmc.fabric-api:fabric-api:${fabric_version}")
 	modImplementation("com.github.apace100:origins-fabric:${origins_version}")
 	modImplementation("com.github.virtuoel:pehkui:${pehkui_version}")
 	modImplementation("com.github.CoutteauSam:Seleni:${seleni_version}")
+    }
 ```
-`}`
 
 ---
 **gradle.properties**
