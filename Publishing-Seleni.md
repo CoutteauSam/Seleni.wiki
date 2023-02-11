@@ -5,7 +5,7 @@ This page is more intendent for me personally so that I don't forget any steps
 ### Checklist
 
 - add Features
-- merge everything to `development` using pull requests
+- merge everything to `dev` using pull requests
 - test all features again
   - client
   - LAN
