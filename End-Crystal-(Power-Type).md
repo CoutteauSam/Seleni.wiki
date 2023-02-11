@@ -1,6 +1,6 @@
 ## Description
 
-Allows end crystals to affect the player and renders a beam pointing to them.
+Allows end crystals to grant boosts to a player within range as well as rendering a beam towards them.
 
 ## Fields
 
