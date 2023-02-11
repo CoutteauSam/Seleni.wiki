@@ -30,4 +30,7 @@ Allows end crystals to affect the player and renders a beam pointing to them.
 
 (This will cause the entity to slowly heal over time when near end crystals.
 
+## Notes
+The bientity action is executed with the end crystal as the actor and power holder as the target when the crystal is "powering" the power holder
+
 [1]: https://origins.readthedocs.io/en/latest/types/meta_action_types/#bientity-actions
