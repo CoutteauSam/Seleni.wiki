@@ -1,7 +1,7 @@
 ## [Home](https://github.com/CoutteauSam/Seleni/wiki)
 
 ## Development
-* [Adding Seleni as a Dependency](https://github.com/CoutteauSam/Seleni/wiki/Adding-Seleni-Dependency)
+* [Adding Seleni as a Dependency](https://github.com/CoutteauSam/Seleni/wiki/Adding-Seleni-as-a-Dependency)
 * [Publishing Seleni](https://github.com/CoutteauSam/Seleni/wiki/Publishing-Seleni)
 * [Resources](https://github.com/CoutteauSam/Seleni/wiki/Resources)
 
