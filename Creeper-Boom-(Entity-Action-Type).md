@@ -1,6 +1,6 @@
 ## Description
 
-Summons a creeper explosion at the position of the entity
+Enables an entity to explode like a creeper and, for example, drop skulls of mobs it kills.
 
 ## Fields
 
