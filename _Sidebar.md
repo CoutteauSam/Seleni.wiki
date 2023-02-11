@@ -2,7 +2,6 @@
 
 ## [Development](https://fabricmc.net/wiki/tutorial:setup)
 * [Adding Seleni as a Dependency](https://github.com/CoutteauSam/Seleni/wiki/Adding-Seleni-as-a-Dependency)
-* [Modding Resources](https://github.com/CoutteauSam/Seleni/wiki/Modding-Resources)
 * [Publishing Seleni](https://github.com/CoutteauSam/Seleni/wiki/Publishing-Seleni)
 
 ## [Entity Action Types](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
