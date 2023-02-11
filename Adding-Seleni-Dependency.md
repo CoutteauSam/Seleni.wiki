@@ -1,5 +1,4 @@
-In order to add Seleni as a dependency to your (modding) project, you will need to add the following additions to your project files.
-You might need to reimport/rebuild/reload your (gradle) project after these changes.
+In order to add Seleni as a dependency for your modding project, you will need to add the following to your project files. You might need to reimport/rebuild/reload your (gradle) project after these changes.
 
 ---
 **build.gradle**
