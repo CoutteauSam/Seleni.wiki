@@ -24,4 +24,7 @@ Causes entities to lose interest in the power holder.
 
 (This will make all entities further than 5 blocks lose interest in the power holder).
 
+## Notes
+The bientity condition is executed with some entity as the actor and power holder as the target.
+
 [1]: https://origins.readthedocs.io/en/latest/types/meta_condition_types/#bi-entity_conditions
