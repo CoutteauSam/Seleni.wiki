@@ -3,17 +3,17 @@
 ## Development
 * [Adding Seleni as a Dependency](https://github.com/CoutteauSam/Seleni/wiki/Adding-Seleni-as-a-Dependency)
 * [Publishing Seleni](https://github.com/CoutteauSam/Seleni/wiki/Publishing-Seleni)
-* [Resources](https://github.com/CoutteauSam/Seleni/wiki/Resources)
+* [Resources](https://github.com/CoutteauSam/Seleni/wiki/Modding-Resources)
 
 ## Entity Action Types
-* [Area Effect From Active Status Effects](https://github.com/CoutteauSam/Seleni/wiki/Area-Effect-From-Active-Status-Effects)
-* [Creeper Boom](https://github.com/CoutteauSam/Seleni/wiki/Creeper-Boom)
+* [Area Effect From Active Status Effects](https://github.com/CoutteauSam/Seleni/wiki/Area-Effect-From-Active-Status-Effects-(Entity-Action-Type))
+* [Creeper Boom](https://github.com/CoutteauSam/Seleni/wiki/Creeper-Boom-(Entity-Action-Type))
 
 ## Power Types
-* [Charged](https://github.com/CoutteauSam/Seleni/wiki/Charged)
-* [End Crystal](https://github.com/CoutteauSam/Seleni/wiki/End-Crystal)
-* [Faster Potion](https://github.com/CoutteauSam/Seleni/wiki/Faster-Potion)
-* [Modify Behaviour](https://github.com/CoutteauSam/Seleni/wiki/Modify-Behaviour)
-* [Modify Size](https://github.com/CoutteauSam/Seleni/wiki/Modify-Size)
-* [No Air](https://github.com/CoutteauSam/Seleni/wiki/No-Air)
-* [Skin Overlay](https://github.com/CoutteauSam/Seleni/wiki/Skin-Overlay)
+* [Charged](https://github.com/CoutteauSam/Seleni/wiki/Charged-(Power-Type))
+* [End Crystal](https://github.com/CoutteauSam/Seleni/wiki/End-Crystal-(Power-Type))
+* [Faster Potion](https://github.com/CoutteauSam/Seleni/wiki/Faster-Potion-(Power-Type))
+* [Modify Behaviour](https://github.com/CoutteauSam/Seleni/wiki/Modify-Behaviour-(Power-Type))
+* [Modify Size](https://github.com/CoutteauSam/Seleni/wiki/Modify-Size-(Power-Type))
+* [No Air](https://github.com/CoutteauSam/Seleni/wiki/No-Air-(Power-Type))
+* [Skin Overlay](https://github.com/CoutteauSam/Seleni/wiki/Skin-Overlay-(Power-Type))
