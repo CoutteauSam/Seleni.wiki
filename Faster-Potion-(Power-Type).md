@@ -6,7 +6,7 @@ Causes potion effects to run out quicker
 
 | Field                | Type                 | Default          | Description                                                           |
 |----------------------|----------------------|------------------|-----------------------------------------------------------------------|
-| `speed`              | [Integer][1]         | 1                | Determines the speed at which potion effects run out                  |
+| `speed`              | [Integer][1]         | `1`              | Determines the speed at which potion effects run out                  |
 
 
 ## Example
