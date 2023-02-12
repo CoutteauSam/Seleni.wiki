@@ -6,7 +6,7 @@ Allows end crystals to grant boosts to a player within range as well as renderin
 
 | Field                | Type                   | Default                  | Description                                                               |
 |----------------------|------------------------|--------------------------|---------------------------------------------------------------------------|
-| `bientity_action`    | [Bientity Action][1]   | N/A                      | Determines action which happens when the power holder is near end crystals|
+| `bientity_action`    | [Bientity Action][1]   | `N/A`                    | Determines action which happens when the power holder is near end crystals|
 
 
 ## Example
