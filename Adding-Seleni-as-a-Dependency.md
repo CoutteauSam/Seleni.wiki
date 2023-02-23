@@ -23,9 +23,9 @@ In order to add Seleni as a dependency for your modding project, you will need t
 ---
 **gradle.properties**
 ```gradle
-fabric_version=0.73.2+1.19.3
+fabric_version=0.75.0+1.19.3
 origins_version=1.8.1
-pehkui_version=3.6.3
+pehkui_version=3.7.0
 seleni_version=0.2.1
 ```
 _(Change these versions to the ones relevant to your project)_
