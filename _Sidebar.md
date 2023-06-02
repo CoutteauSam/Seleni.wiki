@@ -1,6 +1,6 @@
 ## [Home](https://github.com/CoutteauSam/Seleni/wiki)
 
-## [Development](https://fabricmc.net/wiki/tutorial:setup)
+## Development
 * [Adding Seleni as a Dependency](https://github.com/CoutteauSam/Seleni/wiki/Adding-Seleni-as-a-Dependency)
 * [Publishing Seleni](https://github.com/CoutteauSam/Seleni/wiki/Publishing-Seleni)
 
