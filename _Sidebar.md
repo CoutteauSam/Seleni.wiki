@@ -13,6 +13,5 @@
 * [End Crystal](https://github.com/CoutteauSam/Seleni/wiki/End-Crystal-(Power-Type))
 * [Faster Potion](https://github.com/CoutteauSam/Seleni/wiki/Faster-Potion-(Power-Type))
 * [Modify Behaviour](https://github.com/CoutteauSam/Seleni/wiki/Modify-Behaviour-(Power-Type))
-* [Modify Size](https://github.com/CoutteauSam/Seleni/wiki/Modify-Size-(Power-Type))
 * [No Air](https://github.com/CoutteauSam/Seleni/wiki/No-Air-(Power-Type))
 * [Skin Overlay](https://github.com/CoutteauSam/Seleni/wiki/Skin-Overlay-(Power-Type))
