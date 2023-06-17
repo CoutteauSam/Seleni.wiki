@@ -7,7 +7,7 @@ Two [Entity Actions Types](https://origins.readthedocs.io/en/latest/types/entity
 - [`seleni:area_effect_from_active_status_effects`](https://github.com/CoutteauSam/Seleni/wiki/Area-Effect-From-Active-Status-Effects-(Entity-Action-Type))
 - [`seleni:creeper_boom`](https://github.com/CoutteauSam/Seleni/wiki/Creeper-Boom-(Entity-Action-Type))
 
-Seven [Power Types](https://origins.readthedocs.io/en/latest/types/power_types/)
+Six [Power Types](https://origins.readthedocs.io/en/latest/types/power_types/)
 
 - [`seleni:charged`](https://github.com/CoutteauSam/Seleni/wiki/Charged-(Power-Type))
 - [`seleni:end_crystal`](https://github.com/CoutteauSam/Seleni/wiki/End-Crystal-(Power-Type))
