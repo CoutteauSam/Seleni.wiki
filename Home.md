@@ -16,8 +16,3 @@ Seven [Power Types](https://origins.readthedocs.io/en/latest/types/power_types/)
 - [`seleni:modify_size`](https://github.com/CoutteauSam/Seleni/wiki/Modify-Size-(Power-Type))
 - [`seleni:no_air`](https://github.com/CoutteauSam/Seleni/wiki/No-Air-(Power-Type))
 - [`seleni:skin_overlay`](https://github.com/CoutteauSam/Seleni/wiki/Skin-Overlay-(Power-Type))
-
-
-One [Scale Type](https://github.com/Virtuoel/Pehkui/wiki/Scale-Types)
-
-- [`seleni:modify_size`](/)
