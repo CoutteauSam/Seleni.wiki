@@ -15,7 +15,6 @@ In order to add Seleni as a dependency for your modding project, you will need t
     dependencies {
 	modImplementation("net.fabricmc.fabric-api:fabric-api:${fabric_version}")
 	modImplementation("com.github.apace100:origins-fabric:${origins_version}")
-	modImplementation("com.github.virtuoel:pehkui:${pehkui_version}")
 	modImplementation("com.github.CoutteauSam:Seleni:${seleni_version}")
     }
 ```
@@ -23,10 +22,9 @@ In order to add Seleni as a dependency for your modding project, you will need t
 ---
 **gradle.properties**
 ```gradle
-fabric_version=0.75.1+1.19.3
-origins_version=1.8.1
-pehkui_version=3.7.0
-seleni_version=0.2.1
+fabric_version=0.83.0+1.19.4
+origins_version=1.9.0
+seleni_version=0.2.3
 ```
 _(Change these versions to the ones relevant to your project)_
 
