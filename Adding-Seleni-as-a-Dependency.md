@@ -46,7 +46,7 @@ https://raw.githubusercontent.com/CoutteauSam/Seleni/main/extra/seleni_badge.png
 ```
 https://github.com/CoutteauSam/Seleni/wiki
 ```
-**Github:**
+**GitHub:**
 ```
 https://github.com/CoutteauSam/Seleni
 ```
